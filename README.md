@@ -11,8 +11,8 @@
 - HTML, CSS
 
 ## 📂 Projects
-- 🔹 CP Project (C++)
-- 🔹 Static Website (HTML/CSS)
+- 🔹 Employee Salary and Attendance Management System
+- 🔹 Static eCommerce Website (HTML/CSS)
 
 ## 🚀 Goals
 - Improve problem solving
