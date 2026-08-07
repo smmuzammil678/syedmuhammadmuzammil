@@ -1,12 +1,13 @@
 # Hi, I'm Muzammil 👋
 
-🎓 BS Computer Science Student  
-💻 Learning Java (OOP) & C++  
-🌐 Beginner Web Developer  
+🎓 Aspiring Data Analyst
+💻 Passionate about problems solving and analytical problems
+🌐 
 
 ## 🔧 Skills
 - C++
 - Java (OOP Basics)
+- MS Excel - Data Cleaning
 - HTML, CSS
 
 ## 📂 Projects
@@ -15,4 +16,5 @@
 
 ## 🚀 Goals
 - Improve problem solving
+- Data Analysis
 - Build advanced projects
